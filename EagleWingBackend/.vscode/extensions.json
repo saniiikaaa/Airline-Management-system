@@ -1,0 +1,19 @@
+{
+    // Recommended extensions to improve IntelliSense and coding experience across languages
+    "recommendations": [
+        "VisualStudioExptTeam.vscodeintellicode",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "eamodio.gitlens",
+        "ms-vscode.cpptools",
+        "ms-dotnettools.csharp",
+        "vscjava.vscode-java-pack",
+        "redhat.vscode-yaml",
+        "ms-azuretools.vscode-docker",
+        "msjsdiag.debugger-for-chrome",
+        "ms-vscode.vscode-typescript-next",
+        "streetsidesoftware.code-spell-checker"
+    ]
+}
